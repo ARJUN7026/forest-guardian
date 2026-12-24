@@ -13,5 +13,5 @@ Move with arrows, Space to fire. Press **P** to pause and **R** to restart. Your
 ## Project
 
 - Game type: Defend the forest seed from waves of wandering pests.
-- Source: `index.html` (self-contained HTML, CSS, and JavaScript)
+- Source: `index.html` (self-contained browser technologies)
 - License: MIT
